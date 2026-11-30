@@ -168,7 +168,7 @@
     "format": "node scripts/format.mjs --write"
   },
   "dependencies": {
-    "@raycast/api": "^2.13.1",
+    "@raycast/api": "^2.14.0",
     "react": "19.3.1"
   },
   "devDependencies": {
