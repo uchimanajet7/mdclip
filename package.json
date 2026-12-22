@@ -168,17 +168,17 @@
     "format": "node scripts/format.mjs --write"
   },
   "dependencies": {
-    "@raycast/api": "^2.13.1",
+    "@raycast/api": "^2.18.1",
     "react": "19.3.1"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.2.0",
     "@types/node": "26.6.5",
     "@types/react": "19.3.0",
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "esbuild": "^0.28.2",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "allowScripts": {
